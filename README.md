@@ -1,0 +1,1 @@
+ForgeFlow is an AI-driven project management prototype built for the Nexforge Hackathon. It instantly translates high-level concepts into actionable, categorized workflows to boost team productivity. Built with Next.js and Tailwind CSS.# nexforge-forgeflow
